@@ -21,7 +21,6 @@ class CarManager:
         self.gen_y_pos()
         self.move_distance = STARTING_MOVE_DISTANCE
 
-
     def gen_y_pos(self):
         for i in range(-250,260,15):
             self.y_pos.append(i)
@@ -34,7 +33,7 @@ class CarManager:
     def update_mov_distance(self):
         self.move_distance += MOVE_INCREMENT
 
-    def move_car(self):
+    def move_cars(self):
         for car in self.cars:
             car.fd(self.move_distance)
             if car.xcor() < -320:

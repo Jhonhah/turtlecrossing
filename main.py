@@ -32,7 +32,7 @@ while game_is_on:
     if frequency == 6:
         car_manager.gen_car()
         frequency = 0
-    car_manager.move_car()
+    car_manager.move_cars()
     frequency += 1
 
     # Detect collisions with car
